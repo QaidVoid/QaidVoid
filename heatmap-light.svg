@@ -14,7 +14,6 @@
 <text x="719.0188679245283" y="58.4" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#1f2328" opacity="0.55">Oct</text>
 <text x="797.5094339622642" y="58.4" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#1f2328" opacity="0.55">Nov</text>
 <text x="860.3018867924528" y="58.4" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#1f2328" opacity="0.55">Dec</text>
-<rect x="44" y="135.49056603773585" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#ebedf0"/>
 <rect x="44" y="151.18867924528303" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#ebedf0"/>
 <rect x="59.698113207547166" y="57" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#ebedf0"/>
 <rect x="59.698113207547166" y="72.69811320754717" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#ebedf0"/>
@@ -28,7 +27,7 @@
 <rect x="75.39622641509433" y="88.39622641509433" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#30a14e"/>
 <rect x="75.39622641509433" y="104.09433962264151" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#30a14e"/>
 <rect x="75.39622641509433" y="119.79245283018868" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#30a14e"/>
-<rect x="75.39622641509433" y="135.49056603773585" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#30a14e"/>
+<rect x="75.39622641509433" y="135.49056603773585" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#40c463"/>
 <rect x="75.39622641509433" y="151.18867924528303" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#30a14e"/>
 <rect x="91.09433962264151" y="57" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#30a14e"/>
 <rect x="91.09433962264151" y="72.69811320754717" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#30a14e"/>
@@ -350,7 +349,7 @@
 <rect x="797.5094339622642" y="88.39622641509433" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#9be9a8"/>
 <rect x="797.5094339622642" y="104.09433962264151" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#30a14e"/>
 <rect x="797.5094339622642" y="119.79245283018868" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#40c463"/>
-<rect x="797.5094339622642" y="135.49056603773585" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#216e39"/>
+<rect x="797.5094339622642" y="135.49056603773585" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#30a14e"/>
 <rect x="797.5094339622642" y="151.18867924528303" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#40c463"/>
 <rect x="813.2075471698113" y="57" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#40c463"/>
 <rect x="813.2075471698113" y="72.69811320754717" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#9be9a8"/>
@@ -374,21 +373,22 @@
 <rect x="844.6037735849056" y="135.49056603773585" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#9be9a8"/>
 <rect x="844.6037735849056" y="151.18867924528303" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#40c463"/>
 <rect x="860.3018867924528" y="57" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#9be9a8"/>
-<rect x="860.3018867924528" y="72.69811320754717" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#9be9a8"/>
-<rect x="860.3018867924528" y="88.39622641509433" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#40c463"/>
+<rect x="860.3018867924528" y="72.69811320754717" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#216e39"/>
+<rect x="860.3018867924528" y="88.39622641509433" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#216e39"/>
 <rect x="860.3018867924528" y="104.09433962264151" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#9be9a8"/>
 <rect x="860.3018867924528" y="119.79245283018868" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#216e39"/>
-<rect x="860.3018867924528" y="135.49056603773585" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#9be9a8"/>
+<rect x="860.3018867924528" y="135.49056603773585" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#30a14e"/>
+<rect x="860.3018867924528" y="151.18867924528303" width="13.69811320754717" height="13.69811320754717" rx="2" fill="#ebedf0"/>
 <text x="36" y="90.07169811320753" font-size="7" font-family="JetBrains Mono, monospace" text-anchor="end" fill="#1f2328" opacity="0.5">Mon</text>
 <text x="36" y="121.4679245283019" font-size="7" font-family="JetBrains Mono, monospace" text-anchor="end" fill="#1f2328" opacity="0.5">Wed</text>
 <text x="36" y="152.86415094339623" font-size="7" font-family="JetBrains Mono, monospace" text-anchor="end" fill="#1f2328" opacity="0.5">Fri</text>
 <rect x="47" y="245.18679245283022" width="108.85714285714286" height="11.7" rx="1" fill="#30a14e" opacity="0.7"/>
-<rect x="165.85714285714286" y="229.33910192165237" width="108.85714285714286" height="27.547690531177828" rx="1" fill="#30a14e" opacity="0.7"/>
-<rect x="284.7142857142857" y="231.40619199093643" width="108.85714285714286" height="25.480600461893765" rx="1" fill="#30a14e" opacity="0.7"/>
+<rect x="165.85714285714286" y="219.38644603250688" width="108.85714285714286" height="37.500346420323325" rx="1" fill="#30a14e" opacity="0.7"/>
+<rect x="284.7142857142857" y="227.7313652010981" width="108.85714285714286" height="29.155427251732103" rx="1" fill="#30a14e" opacity="0.7"/>
 <rect x="403.57142857142856" y="197.56716196784174" width="108.85714285714286" height="59.31963048498845" rx="1" fill="#30a14e" opacity="0.7"/>
 <rect x="522.4285714285714" y="178.8867924528302" width="108.85714285714286" height="78" rx="1" fill="#30a14e" opacity="0.7"/>
-<rect x="641.2857142857143" y="235.84660769532445" width="108.85714285714286" height="21.04018475750577" rx="1" fill="#30a14e" opacity="0.7"/>
-<rect x="760.1428571428571" y="216.63032594012813" width="108.85714285714286" height="40.256466512702076" rx="1" fill="#30a14e" opacity="0.7"/>
+<rect x="641.2857142857143" y="233.2436053858556" width="108.85714285714286" height="23.643187066974598" rx="1" fill="#30a14e" opacity="0.7"/>
+<rect x="760.1428571428571" y="216.17097259139834" width="108.85714285714286" height="40.71581986143187" rx="1" fill="#30a14e" opacity="0.7"/>
 <text x="770" y="294.4" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="end" fill="#1f2328" opacity="0.5">Less</text>
 <rect x="776" y="280" width="11" height="11" rx="2" fill="#ebedf0"/>
 <rect x="789" y="280" width="11" height="11" rx="2" fill="#9be9a8"/>
@@ -396,5 +396,5 @@
 <rect x="815" y="280" width="11" height="11" rx="2" fill="#30a14e"/>
 <rect x="828" y="280" width="11" height="11" rx="2" fill="#216e39"/>
 <text x="848" y="294.4" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#1f2328" opacity="0.5">More</text>
-<text x="44" y="295.2" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#1f2328" opacity="0.6">11365 contributions in the last year | 120d current streak | 120d best</text>
+<text x="44" y="295.2" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#1f2328" opacity="0.6">11583 contributions in the last year | 121d current streak | 121d best</text>
 </svg>
