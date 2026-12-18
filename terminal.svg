@@ -4,9 +4,9 @@
 <rect x="2" y="2" width="796" height="396" fill="none" stroke="#33ff33" stroke-width="1" opacity="0.3"/>
 <text x="20" y="37.60000000000001" font-size="12" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33">&gt; ghpulse --user QaidVoid --scene terminal</text>
 <text x="20" y="62.8" font-size="11" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33">REPOS:    153</text>
-<text x="20" y="80.8" font-size="11" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#ffb000">STARS:    2819</text>
+<text x="20" y="80.8" font-size="11" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#ffb000">STARS:    2821</text>
 <text x="20" y="98.8" font-size="11" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33">COMMITS:  12888</text>
-<text x="20" y="116.8" font-size="11" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33">ALL-TIME: 13966</text>
+<text x="20" y="116.8" font-size="11" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33">ALL-TIME: 13970</text>
 <line x1="20" y1="124" x2="780" y2="124" stroke="#33ff33" stroke-width="0.5" opacity="0.3"/>
 <text x="20" y="154.8" font-size="11" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#ffb000">&gt; top languages</text>
 <text x="20" y="188.36666666666667" font-size="10" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#dea584">Rust</text>
@@ -25,19 +25,19 @@
 <rect x="208" y="191.85" width="72.38689554906173" height="7.950000000000001" rx="1" fill="#3178c6"/>
 <rect x="208" y="209.51666666666668" width="62.63617036378406" height="7.950000000000001" rx="1" fill="#ff3e00"/>
 <rect x="208" y="227.18333333333334" width="57.34160847031963" height="7.950000000000001" rx="1" fill="#00add8"/>
-<rect x="208" y="244.85000000000002" width="56.539136302360966" height="7.950000000000001" rx="1" fill="#89e051"/>
+<rect x="208" y="244.85000000000002" width="56.552993802872564" height="7.950000000000001" rx="1" fill="#89e051"/>
 <rect x="208" y="262.5166666666667" width="56.269059450338666" height="7.950000000000001" rx="1" fill="#5f5f5f"/>
 <rect x="208" y="280.18333333333334" width="53.984231141630055" height="7.950000000000001" rx="1" fill="#7d3ebb"/>
 <rect x="208" y="297.85" width="53.529289456464895" height="7.950000000000001" rx="1" fill="#3572a5"/>
 <rect x="208" y="315.5166666666667" width="53.34223868331489" height="7.950000000000001" rx="1" fill="#f1e05a"/>
-<rect x="208" y="333.18333333333334" width="52.952903513649055" height="7.950000000000001" rx="1" fill="#a97bff"/>
+<rect x="208" y="333.18333333333334" width="52.95290351364906" height="7.950000000000001" rx="1" fill="#a97bff"/>
 <rect x="208" y="350.85" width="52.3355283641708" height="7.950000000000001" rx="1" fill="#e34c26"/>
 <rect x="208" y="368.5166666666667" width="49.6" height="7.950000000000001" rx="1" fill="#b07219"/>
 <text x="712" y="187.56666666666666" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33" opacity="0.6">81.5%</text>
 <text x="288.3868955490617" y="205.23333333333332" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33" opacity="0.6">4.5%</text>
 <text x="278.63617036378406" y="222.9" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33" opacity="0.6">2.7%</text>
 <text x="273.3416084703196" y="240.56666666666666" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33" opacity="0.6">1.7%</text>
-<text x="272.539136302361" y="258.23333333333335" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33" opacity="0.6">1.6%</text>
+<text x="272.55299380287255" y="258.23333333333335" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33" opacity="0.6">1.6%</text>
 <text x="272.26905945033866" y="275.90000000000003" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33" opacity="0.6">1.5%</text>
 <text x="269.98423114163006" y="293.56666666666666" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33" opacity="0.6">1.1%</text>
 <text x="269.5292894564649" y="311.23333333333335" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="start" fill="#33ff33" opacity="0.6">1%</text>
